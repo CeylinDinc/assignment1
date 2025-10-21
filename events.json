@@ -1,0 +1,82 @@
+[
+    {
+        "id": 1,
+        "name": "Test event 1",
+        "date": "2024-03-06",
+        "organizer": {
+            "name": "fdev",
+            "email": "fdev@example.com"
+        },
+        "status": "active",
+        "type": "event",
+        "joiners": [
+            {
+                "name": "Test User",
+                "email": "test@test.com",
+                "country": "Hungary"
+            }
+        ],
+        "location": "Budapest, Hungary",
+        "max_attendees": 100
+    },
+    {
+        "id": 43,
+        "name": "Test event 3",
+        "date": "2025-12-01",
+        "organizer": {
+            "name": "Ece",
+            "email": "ece@example.com"
+        },
+        "status": "active",
+        "type": "event",
+        "location": "Budapest, Hungary",
+        "max_attendees": 80,
+        "joiners": [
+            {
+                "name": "Ali",
+                "email": "ali@example.com",
+                "country": "Turkey"
+            }
+        ]
+    },
+    {
+        "id": 89,
+        "name": "alma",
+        "date": "string",
+        "organizer": {
+            "name": "string",
+            "email": "string"
+        },
+        "status": "string",
+        "type": "string",
+        "location": "string",
+        "max_attendees": 0,
+        "joiners": [
+            {
+                "name": "string",
+                "email": "string",
+                "country": "string"
+            }
+        ]
+    },
+    {
+        "id": 32,
+        "name": "Test event 2",
+        "date": "2026-01-01",
+        "organizer": {
+            "name": "Ece",
+            "email": "ece@example.com"
+        },
+        "status": "active",
+        "type": "event",
+        "location": "Budapest, Hungary",
+        "max_attendees": 80,
+        "joiners": [
+            {
+                "name": "Ali",
+                "email": "ali@example.com",
+                "country": "Turkey"
+            }
+        ]
+    }
+]
